@@ -382,6 +382,36 @@
             .section-title {
                 font-size: 1.8rem;
             }
+
+            .hero-flex {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-content {
+                text-align: center;
+            }
+        }
+
+        /* Hero Section Flex */
+        .hero-flex {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        .hero-img img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            object-fit: cover;
+        }
+
+        .hero-content {
+            text-align: left;
+            max-width: 500px;
         }
     </style>
 </head>
@@ -393,7 +423,7 @@
                 <div class="logo">Rubayed</div>
                 <div class="nav-links">
                     <a href="#home">Home</a>
-                    <a href="#trending">Trending</a>
+                    <a href="#trend">Trending</a>
                     <a href="#projects">Projects</a>
                     <a href="#skills">Skills</a>
                     <a href="#contact">Contact</a>
@@ -407,15 +437,20 @@
 
     <!-- Hero Section -->
     <section class="hero" id="home">
-        <div class="container">
-            <h1>Web Developer & UI/UX Designer</h1>
-            <p>I create beautiful, functional websites and applications with a focus on user experience and modern design trends.</p>
-            <a href="#contact" class="btn">Get In Touch</a>
+        <div class="container hero-flex">
+            <div class="hero-img">
+                <img src="Rakib.jpeg" alt="Rubayed's Photo">
+            </div>
+            <div class="hero-content">
+                <h1>Web Developer & UI/UX Designer</h1>
+                <p>I create beautiful, functional websites and applications with a focus on user experience and modern design trends.</p>
+                <a href="#contact" class="btn">Hire</a>
+            </div>
         </div>
     </section>
 
     <!-- Trending Section -->
-    <section class="trending" id="trending">
+    <section class="trending" id="trend">
         <div class="container">
             <h2 class="section-title">Currently <span>Trending</span></h2>
             <div class="trending-cards">
@@ -525,7 +560,7 @@
     <footer>
         <div class="container">
             <div class="social-links">
-                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="https://github.com/rubayed99" target="_blank"><i class="fab fa-github"></i></a>
                 <a href="#"><i class="fab fa-linkedin"></i></a>
                 <a href="#"><i class="fab fa-twitter"></i></a>
                 <a href="#"><i class="fab fa-instagram"></i></a>
